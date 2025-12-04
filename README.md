@@ -16,3 +16,13 @@ This diagram illustrates how political parties lead to candidates, voters partic
 
 ![Parties to Winner](./system_flow.jpg)
 
+# 🏗️ 3. System Architecture
+
+This architecture shows the complete distributed pipeline including:
+
+- Kafka ingestion  
+- Spark real-time processing cluster  
+- PostgreSQL  
+- Output to dashboards (Streamlit)  
+
+![Voting System Architecture](./system_architecture.jpg)
