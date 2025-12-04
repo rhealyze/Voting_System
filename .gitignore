@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Spark / Checkpoints
+spark-warehouse/
+derby.log
+checkpoint/
+checkpoints/
+
+# Kafka / Zookeeper (if local dirs exist)
+kafka-logs/
+zookeeper/
+zookeeper-data/
+logs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Build / Dist
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# Cache
+.cache/
+*.tmp
+*.temp
+.ipynb_checkpoints/
